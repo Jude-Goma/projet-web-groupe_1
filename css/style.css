@@ -1,0 +1,841 @@
+:root{
+     --couleur-principale: #806747;
+    --couleur-secondaire: #30251F;
+    --couleur-fond: #f8f6f1;
+    --couleur-texte: #F8F0E5;
+    --couleur-beige: #c9c0b2;
+    --couleur-blanc: #ffffff;
+    --couleur-sombre: #17130F;
+    --transition: 0.3s ease;
+    
+
+}
+
+
+
+
+/*La premiere section*/
+.hero{
+
+    height: 600px;
+    background-image:linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("../images/premier_image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--couleur-texte);
+    font-size: 900%;
+}
+.hero p{
+    color: var(--couleur-texte);
+    max-width: 600px;
+    margin: 0 auto;
+    position: absolute;
+    top: 70%;
+    left: 60%;
+}
+#bouton_1{
+    padding: 10px;
+    color: var(--couleur-sombre);
+    background-color: var(--couleur-texte);
+    border: none;
+    border-radius: 15px;
+    margin-left: 799px;
+    margin-top: 500px;
+
+}
+
+.hero a{
+    font-size: 13px;
+    color: var(--couleur-texte);
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 07px;
+}
+.hero nav{
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    display: flex;
+    gap: 30px;
+
+}
+
+
+/*La deuxieme section*/
+.Philosophi img{
+     display: block;
+    margin-left: 649px;
+   
+}
+.Philosophi {
+    position: relative;
+}
+.Philosophi h2{
+    text-align: left;
+}
+.Philosophi h2{
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--couleur-secondaire);
+    font-size: 50px;
+}
+.Philosophi p{
+    color: var(--couleur-secondaire);
+    max-width: 600px;
+    margin: 0 auto;
+    position: absolute;
+    top: 85%;
+    left: 1px;
+}
+.Philosophi h3{
+    position: absolute;
+    max-width: 600px;
+    top: 60%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--couleur-secondaire);
+    font-size: 70px;
+}
+
+/*La troisieme section*/
+.pied_de_page {
+
+    margin-top: 0;
+    padding-top: 0;
+    height: 400px;
+
+    background-image:linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("../images/carte.jpg");
+    background-size: cover;
+    background-position: center;
+   
+}
+.pied_de_page {
+    position: relative;
+}
+.pied_de_page h2{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--couleur-texte);
+    font-size: 50px;
+
+}
+.pied_de_page p{
+color: var(--couleur-texte);
+    max-width: 400px;
+    margin: 0 auto;
+    position: absolute;
+    top: 55%;
+    left: 35%;
+}
+
+#bouton_2{
+    padding: 10px;
+    color: var(--couleur-sombre);
+    background-color: var(--couleur-texte);
+    border: none;
+    border-radius: 15px;
+    margin-left: 600px;
+    margin-top: 300px;
+}
+
+/*La quatrieme section*/
+
+/*Premiere carte*/
+.carte {
+    position: relative;
+    width: 350px;
+    height: 450px;
+    overflow: hidden;
+    position: absolute;
+    margin-left: 90px;
+    margin-top: 400px;
+   
+}
+.carte img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.texte-carte {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    color: var(--couleur-texte);
+    z-index: 2;
+}
+
+.carte::after{
+    content: "";
+    position:absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+
+
+/*deuxieme carte*/
+.carte_2{
+    position: relative;
+    width: 350px;
+    height: 450px;
+    overflow: hidden;
+    position: absolute;
+
+    margin-left: 500px;
+    margin-top: 400px;
+}
+.carte_2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.texte_carte_2 {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    color: var(--couleur-blanc);
+    z-index: 2;
+}
+.carte_2::after{
+    content: "";
+    position:absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+/*troisieme carte*/
+.carte_3{
+    position: relative;
+    width: 350px;
+    height: 450px;
+    overflow: hidden;
+    margin-left: 900px;
+    margin-top: 400px;
+    position: absolute;
+  
+}
+.carte_3 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.texte-carte_3 {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    color: var(--couleur-blanc);
+    z-index: 2;
+}
+.carte_3::after{
+    content: "";
+    position:absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+.le_titre h1{
+    font-size: 50px;
+    margin-top: 30px;
+    margin-left: 600px;
+}
+.le_titre h3{
+    max-width: 900px;
+    font-size: 50px;
+   text-align: center;
+   margin-left: 200px;
+   margin-top: 30px;
+   position: absolute;
+}
+.le_titre p{
+    max-width: 900px;
+    text-align: center;
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 200px;
+    font-size: 14px;
+}
+.clic_bouton{
+    position: relative;
+}
+#bouton{
+    position: absolute;
+    padding: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    color: var(--couleur-sombre);
+    background-color: var(--couleur-texte);
+    border-color: var(--couleur-sombre);
+    border-radius: 15px;
+    margin-left: 600px;
+    margin-top: 900px;
+}
+.info{
+    position: absolute;
+    margin-top: 1000px;
+    margin-left: 548px;
+}
+.le_titre nav{
+     position: absolute;
+    top: 30px;
+    right: 50px;
+    display: flex;
+    gap: 30px;
+}
+.le_titre a{
+    font-size: 13px;
+    color:var(--couleur-sombre);
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 07px;
+}
+
+
+
+/* FORMULAIRE DE RESERVATION */
+
+.reservation-form {
+    width: 70%;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: var(--couleur-fond);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 30px;
+
+    box-sizing: border-box;
+}
+
+/* ORGANISATION DES CHAMPS */
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* LABELS */
+
+.champ label {
+    font-size: 15px;
+    color: #383126;
+    font-weight: 500;
+}
+
+/* CHAMPS DE SAISIE */
+
+.champ input {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    box-sizing: border-box;
+
+    border: 1px solid #c9c0b2;
+    background-color: var(--couleur-blanc);
+
+    font-size: 14px;
+    color: #383126;
+    outline: none;
+}
+
+/* EFFET AU CLIC */
+
+.champ input:focus {
+    border-color: #927653;
+}
+
+/* BOUTON */
+
+.reservation-form button {
+    grid-column: 1 / 3;
+    width: 200px;
+    height: 50px;
+
+    margin: 15px auto 0;
+    border-radius: 25px;
+
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanc);
+
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* SURVOL DU BOUTON */
+
+.reservation-form button:hover {
+    background-color: #57432e;
+}
+.reserver h1{
+    
+    font-size: 40px;
+    margin-left: 500px;
+    color: var(--couleur-texte);
+}
+.reserver p{
+    position: absolute;
+    margin-top: 20px;
+    max-width: 600px;
+    text-align: center;
+    margin-left: 350px;
+    color: var(--couleur-texte);
+}
+.page-reservation {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image:linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("../images/carte.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.reserver nav{
+     position: absolute;
+    top: 30px;
+    right: 50px;
+    display: flex;
+    gap: 30px;
+}
+.reserver a{
+    font-size: 13px;
+    color:var(--couleur-texte);
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 07px;
+}
+.info_bas{
+    position: absolute;
+    color: var(--couleur-texte);
+    text-align: center;
+    max-width: 1000px;
+    margin-left: 550px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #383126;
+    cursor: pointer;
+}
+
+.options input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--couleur-principale);
+    cursor: pointer;
+}
+
+
+a {
+    color: var(--couleur-principale);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+/* Lorsque la souris passe sur le lien */
+a:hover {
+    color: var(--couleur-sombre);
+    text-decoration: underline;
+}
+
+/* Lorsque le lien est sélectionné */
+a:focus {
+    outline: 2px solid var(--couleur-principale);
+    outline-offset: 4px;
+}
+
+button {
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanc);
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+/* Survol */
+button:hover {
+    background-color: var(--couleur-sombre);
+    transform: translateY(-3px);
+}
+
+/* Focus */
+button:focus {
+    outline: 2px solid var(--couleur-principale);
+    outline-offset: 4px;
+}
+
+/* Clic */
+button:active {
+    transform: scale(0.97);
+}
+
+/* 
+   PAGE DE CONFIRMATION - MERCI */
+.page-merci {
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-blanc);
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+
+.page-merci header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* CONTENU PRINCIPAL */
+
+.confirmation {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* PETIT TITRE */
+
+.petit-titre {
+    color: var(--couleur-principale);
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+/* GRAND TITRE */
+
+.confirmation h1 {
+    font-size: 45px;
+    margin: 20px 0;
+    color: var(--couleur-secondaire);
+}
+
+/* PARAGRAPHES */
+
+.confirmation p {
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+/* MESSAGE FINAL */
+
+.message {
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+/* BOUTON RETOUR */
+
+.bouton-retour {
+    display: inline-block;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanc);
+    padding: 15px 30px;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.bouton-retour:hover {
+    background-color: var(--couleur-sombre);
+    transform: translateY(-3px);
+}
+
+.bouton-retour:focus {
+    outline: 2px solid var(--couleur-principale);
+    outline-offset: 4px;
+}
+
+.bouton-retour_1 {
+    background-color: var(--couleur-principale);
+    color: white;
+    padding: 10px 30px;
+    transition: var(--transition);
+    position: absolute;
+    margin-top: 400px;
+    margin-left: 500px;
+    border-radius: 15px;
+}
+.bouton-retour {
+    background-color: var(--couleur-principale);
+    color: white;
+    padding: 10px 30px;
+    transition: var(--transition);
+    position: absolute;
+    margin-top: 400px;
+    margin-left: center;
+    border-radius: 15px;
+}
+
+.bouton-retour_1:hover {
+    background-color: var(--couleur-sombre);
+     color: white;
+}
+.bouton-retour:hover {
+    background-color: var(--couleur-sombre);
+     color: white;
+}
+.page-merci{
+    margin: 0;
+    min-height: 100vh;
+
+    background-image:linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("../images/merci.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.le_footer p{
+     color: var(--couleur-blanc);
+     margin-left: 550px;
+}
+.le_bas{
+    color: var(--couleur-sombre);
+     margin-left: 550px;
+}
+.one {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.carte-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    align-items: start;
+}
+
+.carte-grid section {
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 28px;
+    background-color: var(--couleur-fond);
+    border: 1px solid var(--couleur-beige);
+}
+
+/* Titres des rubriques */
+.carte-grid h2 {
+    color: var(--couleur-secondaire);
+    margin: 0 0 22px;
+}
+
+/* Tableaux */
+.carte-grid table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--couleur-beige);
+    table-layout: fixed;
+}
+
+.carte-grid th,
+.carte-grid td {
+    padding: 12px 10px;
+    border: 1px solid var(--couleur-beige);
+    text-align: left;
+    overflow-wrap: break-word;
+    vertical-align: top;
+}
+
+.carte-grid th {
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanc);
+}
+
+.carte-grid td {
+    color: var(--couleur-sombre);
+    background-color: var(--couleur-blanc);
+}
+
+/* Listes desserts et boissons */
+.carte-grid ul {
+    padding-left: 22px;
+    line-height: 2;
+    color: var(--couleur-secondaire);
+}
+.nv_gation{
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    display: flex;
+    gap: 30px;
+}
+
+
+
+
+
+
+
+
+/* RESPONSIVE TELEPHONE */
+@media screen and (max-width: 600px) {
+    .confirmation h1 {
+        font-size: 30px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+
+    nav  {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 25px 15px;
+    }
+
+}
+
+@media screen and (max-width: 650px) {
+
+    .reservation-form {
+        width: 90%;
+        padding: 25px;
+        grid-template-columns: 1fr;
+    }
+
+    .reservation-form button {
+        grid-column: 1;
+        width: 100%;
+    }
+
+}
+
+.la_carte {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .la_carte {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .reservation-form {
+        width: 95%;
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .reservation-form button {
+        grid-column: 1;
+        width: 100%;
+    }
+
+}
+@media screen and (max-width: 600px) {
+    .carte-grid {
+        grid-template-columns: 1fr;
+        width: 92%;
+        gap: 22px;
+        margin: 25px auto;
+    }
+
+    .carte-grid section {
+        padding: 18px 14px;
+    }
+
+    .carte-grid th,
+    .carte-grid td {
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+
+    .one {
+        padding: 35px 5%;
+    }
+}
+

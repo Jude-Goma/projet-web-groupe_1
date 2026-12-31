@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>2 PALMIERS | Reservation</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-reservation">
+    <header class="reserver">
+        <nav>
+        <a href="../index.html">Acceuil</a>
+        <a href="../pages/carte.html"> Carte</a>
+        <a href="../pages/galerie.html"> Galerie</a>
+        <a href="../pages/reserver.html"> Reservation</a>
+        </nav>
+        <h1>Réserver une table</h1>
+        <p>Nous vous invitons à réserver votre table afin de profiter 
+        pleinement de l'expérience gastronomique 2 PAMIERS.</p>
+    </header>
+    
+<main>
+ <form action="merci.html" method="get" class="reservation-form">
+                    <div class="champ">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="champ">
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="champ">
+        <label for="date">Date de réservation :</label>
+        <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="champ">
+        <label for="time">Heure de réservation :</label>
+        <input type="time" id="time" name="time" required>
+    </div>
+
+    <div class="champ">
+        <label for="guests">Nombre de convives :</label>
+        <input type="number" id="guests" name="guests" min="1" required>
+    </div>
+    <div class="champ">
+    <label>Motif de votre réservation</label>
+
+    <div class="options">
+        <label>
+            <input type="radio" name="motif" value="Anniversaire" required>
+            Anniversaire
+        </label>
+
+        <label>
+            <input type="radio" name="motif" value="Affaires">
+            Repas d'affaires
+        </label>
+
+        <label>
+            <input type="radio" name="motif" value="Autre">
+            Autre
+        </label>
+    </div>
+    </div>
+
+    <div class="champ">
+    <label>Vos préférences</label>
+
+    <div class="options">
+        <label>
+            <input type="checkbox" name="preferences[]" value="Terrasse" required> 
+            Terrasse
+        </label>
+
+        <label>
+            <input type="checkbox" name="preferences[]" value="Fenetre" required>
+            Près de la fenêtre
+        </label>
+
+        <label>
+            <input type="checkbox" name="preferences[]" value="Calme" required>
+            Espace calme
+        </label>
+    </div>
+</div>
+        <button>Reserver une table</button>
+
+</form>
+
+    
+    
+</main>
+
+<footer>
+    <section class="info_bas">
+        <p>L'art de recevoir, depuis 1932.</p>
+        <p>© 2026 2 Palmiers. Tous droits réservés.</p>
+    </section>
+</footer>
+
+</body>
+</html>
